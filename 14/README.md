@@ -1,1 +1,1 @@
-Group 14 Todo REST API Project
+Group 14 Project
