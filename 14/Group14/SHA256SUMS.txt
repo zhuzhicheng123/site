@@ -1,0 +1,8 @@
+Group14 project.zip
+size=2725399 bytes
+sha256=91e674e3c8807bada10759d1e85fe8bad4b8e6595d958f52ef088a1de8f7c383
+url=https://zhuzhicheng123.github.io/site/Group14/project.zip
+
+prebuilt/todo-api-windows-x86_64.exe
+size=5987840 bytes
+sha256=cea5ccd467a418a48e215d696a713747cd18d4395370c703f85476ebae853422
